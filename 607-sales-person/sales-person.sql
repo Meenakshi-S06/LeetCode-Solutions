@@ -1,0 +1,2 @@
+# Write your MySQL query statement below
+select s.name from SalesPerson s where s.sales_id not in(select s1.sales_id from SalesPerson s1 join Orders o on s1.sales_id = o.sales_id join Company c on c.com_id = o.com_id where c.name = "RED");
